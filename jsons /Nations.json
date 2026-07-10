@@ -1,1 +1,35 @@
 #
+[
+  {
+    "name": "w",
+    "leaderName": "w",
+    "adjective": ["w"],
+    "startBias": ["w"],
+    "preferredVictoryType": "w",
+    "personality": "w",
+
+    "startIntroPart1": "w",
+    "startIntroPart2": "w",
+
+    "declaringWar": "w",
+    "attacked": "w",
+    "defeated": "w",
+    "introduction": "w",
+
+    "neutralHello": "w",
+    "hateHello": "w",
+
+    "tradeRequest": "w",
+
+    "outerColor": [w],
+    "innerColor": [w],
+    "favoredReligion": "w",
+    "uniqueName": "w",
+    "uniques": ["w"],
+    "cities": ["w"],
+    "spyNames": ["w"]
+  },
+  {
+    "name": "
+  }
+]
