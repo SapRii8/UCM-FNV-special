@@ -14,6 +14,7 @@
     "declaringWar": "w",
     "attacked": "w",
     "defeated": "w",
+    "denounced": "w",
     "introduction": "w",
 
     "neutralHello": "w",
@@ -25,6 +26,7 @@
     "innerColor": [w],
     "favoredReligion": "w",
     "uniqueName": "w",
+    "uniqueText": "w",
     "uniques": ["w"],
     "cities": ["w"],
     "spyNames": ["w"]
