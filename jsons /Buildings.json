@@ -1,3 +1,4 @@
+#
 [
 {
 "name": "Lucky 38 Casino",
@@ -14,7 +15,7 @@
 "specialistSlots": {
  "Casino Player": 4},
 "requiredTech": "Economics",
-"uniques":
+"uniques": [
  "Free Great Person",
  "[+1 Happiness, +1 Gold] per [4] population [in this city]"]
 },
