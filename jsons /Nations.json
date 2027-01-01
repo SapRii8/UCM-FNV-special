@@ -1,37 +1,42 @@
 #
 [
-  {
-    "name": "w",
-    "leaderName": "w",
-    "adjective": ["w"],
-    "startBias": ["w"],
-    "preferredVictoryType": "w",
-    "personality": "w",
+{
+"name": "New Vegas",
+"leaderName": "Robert Edwin House",
+"adjective": ["Vegas"],
+"startBias": ["Desert", "Coast"],
+"preferredVictoryType": "Scientific",
+"personality": "Robert Edwin House",
 
-    "startIntroPart1": "w",
-    "startIntroPart2": "w",
+"startIntroPart1": "w",
+"startIntroPart2": "w",
 
-    "declaringWar": "w",
-    "attacked": "w",
-    "defeated": "w",
-    "denounced": "w",
-    "introduction": "w",
+"declaringWar": "w",
+"attacked": "w",
+"defeated": "w",
+"denounced": "w",
+"introduction": "w",
 
-    "neutralHello": "w",
-    "hateHello": "w",
+"neutralHello": "w",
+"hateHello": "w",
 
-    "tradeRequest": "w",
+"tradeRequest": "w",
 
-    "outerColor": [w],
-    "innerColor": [w],
-    "favoredReligion": "w",
-    "uniqueName": "w",
-    "uniqueText": "w",
-    "uniques": ["w"],
-    "cities": ["w"],
-    "spyNames": ["w"]
-  },
-  {
-    "name": "
-  }
+"outerColor": [w],
+"innerColor": [w],
+"favoredReligion": "w",
+"uniqueName": "w",
+"uniqueText": "w",
+"uniques": ["w"],
+"cities": ["w"],
+"spyNames": [
+ "Benny", "Swank", 
+ "Nero", "Big Sal", "Cachino", 
+ "Jane", "Marilyn", "Victor", 
+ "The King", "Sergio", "Pacer", 
+ "Courier 6", "Joshua Graham", "Father Elijah", 
+ "Vulpes Inculta", "Lucius", "Aurelius of Phoenix",
+ "Chief Hanlon", "Colonel James Hsu", "Colonel Cassandra Moore", 
+ "Veronica", "Cass", "Craig Boone", "
+}
 ]
