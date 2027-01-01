@@ -1,0 +1,40 @@
+[
+{
+"name": "Lucky 38 Casino",
+"uniqueTo": "New Vegas",
+"isNationalWonder": true,
+"happiness": 4,
+"culture": 4,
+"gold": 8,
+"cost": 200,
+"percentStatBonus": {
+ "culture": 5, "gold": 50},
+"greatPersonPoint": {
+ "Great Artist": 0, "Great Merchant": 2},
+"specialistSlots": {
+ "Casino Player": 4},
+"requiredTech": "Economics",
+"uniques":
+ "Free Great Person",
+ "[+1 Happiness, +1 Gold] per [4] population [in this city]"]
+},
+{
+"name": "RobCo Industries",
+"uniqueTo": "New Vegas",
+"isNationalWonder": true,
+"production": 8,
+"science": 8,
+"cost": 300,
+"percentStatBonus": {
+ "production": 20, "science": 20},
+"greatPersonPoint": {
+ "Great Engineer": 2, "Great Scientist": 2},
+"specialistSlots": {
+ "RobCo Scientist": 4},
+"requiredTech": "Electronics",
+"uniques": [
+ "[5] free [Securitron Mark I] units appear",
+ "[+1 Production, +1 Science] from every [Manufactory]",
+ "[+20]% Production when constructing [Gunpowder, Ranged Gunpowder] units [in this city]"]
+}
+]
