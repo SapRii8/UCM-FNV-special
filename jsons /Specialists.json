@@ -5,17 +5,15 @@
 "culture": 2,
 "gold": 4,
 "greatPersonPoints": {
-"Great Artist": 3,
-"Great Merchant": 3},
+ "Great Artist": 3, "Great Merchant": 3},
 "color": [85,255,255]
 },
 {
 "name": "RobCo Scientist",
 "production": 2,
-"science": 5,
+"science": 4,
 "greatPersonPoints": {
-"Great Engineer": 3,
-"Great Scientist": 3},
+ "Great Engineer": 3, "Great Scientist": 3},
 "color": [85,255,85]
 }
 ]
