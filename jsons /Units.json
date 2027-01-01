@@ -1,0 +1,42 @@
+#
+[
+{
+"name": "Securitron Mark I",
+"unitType": "Gunpowder",
+"uniqueTo": "New Vegas",
+"movement": 2,
+"strength": 75,
+"cost": 370,
+"requiredTech": "Electronics",
+//"obsoleteTech": "Robotics",
+"upgradesTo": "Securitron Mark II",
+"promotions": ["Ignore terrain cost"],
+"uniques": [
+"[+1] Sight",
+"[+20]% Strength <vs [Armored] units>",
+"Can move immediately once bought",
+"Never appears as a Barbarian unit"],
+"attackSound": "machinegun",
+},
+{
+"name": "Securitron Mark II",
+"unitType": "Ranged Gunpowder",
+"uniqueTo": "New Vegas",
+"movement": 3,
+"range": 2,
+"strength": 100,
+"rangedStrength": 100,
+"cost": 400,
+"interceptRange": 3,
+"requiredTech": "Robotics",
+"promotions": ["Ignore terrain cost"],
+"uniques": [
+"[+1] Sight",
+"[+40]% Strength <vs [Armored] units>",
+"[+30]% Strength <vs cities> <when attacking>",
+"[100]% chance to intercept air attacks",
+"Can move immediately once bought",
+"Never appears as a Barbarian unit"],
+"attackSound": "tankshot"
+}
+]
