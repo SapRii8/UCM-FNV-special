@@ -26,8 +26,19 @@
 "innerColor": [0,170,0],
 "favoredReligion": "Followers of the Apocalypse",
 "uniqueName": "The House Always Wins",
-"uniqueText": "w",
-"uniques": ["w"],
+"uniqueText": "Settler, Gold, Science, Production, Engineer, Control",
+"uniques": [
+ "Cannot build [Settler] units",  
+ "Free [Settler] appears <upon entering a new era>", 
+ "[Settler] units gain the [Ignore terrain cost] promotion", 
+ "[+50]% [Gold] [in capital]", 
+ "[+50]% [Science] [in capital]", 
+ "[25]% [Production] [in capital] <when at war>", 
+ "[+1 Production] [in all cities] <for every [100] [Gold]> <when number of [Gold] is less than [10001]>", 
+ "[+100 Production] [in all cities] <when number of [Gold] is more than [10000]>", 
+ "Gain [50] [Gold] <(modified by game speed)> <upon constructing [Gold] [in all cities]>", 
+ "Free [Great Engineer] appears <upon discovering [Engineering] technology>", 
+ "Gain control over [All] tiles in a [5]-tile radius <upon founding a city> <when number of [[Your] Cities] is equal to [1]> <once>"],
 "cities": [
  "New Vegas", "Freeside", "Camp McCarran", "Fortification Hill", "Vault 21", "North Vegas", "South Vegas", "Henderson", "Summerlin", "Primm", "Novac", "Goodsprings", "Jacobstown", "Nipton", "Nelson", "Sloan", "Vault 3", "Vault 19", "Cottonwood Cove", "Hidden Valley", "Ripley", "Garnet", "Piute Point", "Westside", "East Vegas", "West Vegas"],
 "spyNames": [
