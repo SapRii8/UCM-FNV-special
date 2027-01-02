@@ -28,15 +28,9 @@
 "uniqueName": "w",
 "uniqueText": "w",
 "uniques": ["w"],
-"cities": ["w"],
+"cities": [
+ "New Vegas", "Freeside", "Camp McCarran", "Fortification Hill", "Vault 21", "North Vegas", "South Vegas", "Henderson", "Summerlin", "Primm", "Novac", "Goodsprings", "Jacobstown", "Nipton", "Nelson", "Sloan", "Vault 3", "Vault 19", "Cottonwood Cove", "Hidden Valley", "Ripley", "Garnet", "Piute Point", "Westside", "East Vegas", "West Vegas"],
 "spyNames": [
- "Benny", "Swank", 
- "Nero", "Big Sal", "Cachino", 
- "Jane", "Marilyn", "Victor", 
- "The King", "Sergio", "Pacer", 
- "Courier 6", "Joshua Graham", "Doctor Mobius", "Father Elijah", 
- "Vulpes Inculta", "Lucius", "Aurelius of Phoenix",
- "Chief Hanlon", "Colonel James Hsu", "Colonel Cassandra Moore", 
- "Veronica", "Cass", "Craig Boone", "Arcade Gannon"
+ "Benny", "Swank", "Nero", "Big Sal", "Cachino", "Jane", "Marilyn", "Victor", "The King", "Sergio", "Pacer", "Courier 6", "Joshua Graham", "Doctor Mobius", "Father Elijah", "Vulpes Inculta", "Lucius", "Aurelius of Phoenix", "Chief Hanlon", "Colonel James Hsu", "Colonel Cassandra Moore", "Veronica", "Cass", "Craig Boone", "Arcade Gannon"]
 }
 ]
