@@ -22,8 +22,8 @@
 
 "tradeRequest": "w",
 
-"outerColor": [w],
-"innerColor": [w],
+"outerColor": [85,255,85],
+"innerColor": [0,170,0],
 "favoredReligion": "Followers of the Apocalypse",
 "uniqueName": "The House Always Wins",
 "uniqueText": "w",
