@@ -1,0 +1,39 @@
+#
+[
+{
+"name": "Robert Edwin House",
+
+"happiness": 7,
+"food": 5,
+"culture": 5,
+"production": 8,
+"gold": 9,
+"science": 8,
+"faith": 1,
+
+"military": 9,
+"aggressive": 5,
+"declareWar": 5,
+"commerce": 9,
+"diplomacy": 7,
+"loyal": 7,
+"expansion": 5,
+"denounceWillingness": 1
+
+"priorities": {
+ "Tradition": 7,
+ "Liberty": 3,
+ "Honor": 5,
+ "Commerce": 9,
+ "Patronage": 5,
+ "Piety": 0,
+ "Rationalism": 9,
+ "Freedom": 1,
+ "Autocracy": 9,
+ "Order": 0
+},
+"civilopediaText": [{
+ "text": "Robert Edwin House is the President, CEO, and sole proprietor of the New Vegas Strip."
+}]
+}
+]
